@@ -21,6 +21,7 @@ dev = [
     "ruff>=0.17.7",
     "mypy>=2.5.0",
     "black>=26.12.0",
+    "pysayme>=0.15",
 ]
 
 [tool.black]
@@ -39,3 +40,8 @@ exclude = ["tests/"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.pysayme]
+roots = ["camgrab", "tests"]
+strict-roots = true
+strict-reasons = true
