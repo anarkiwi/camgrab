@@ -5,6 +5,7 @@ RUN pip install --no-cache-dir -e ".[dev]"
 RUN black --check .
 RUN ruff check .
 RUN mypy camgrab/
+RUN pysayme check --behaviour
 RUN pytest tests/ -v
 
 FROM ubuntu:26.04 AS final
